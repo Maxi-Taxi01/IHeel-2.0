@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(/c/Users/max/AppData/Local/Programs/Python/Python313/python.exe -c ':*)",
+      "Bash(gh api:*)"
+    ]
+  }
+}
