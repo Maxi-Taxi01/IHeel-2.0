@@ -234,6 +234,78 @@ body {
     grid-column: span 1;
 }
 
+/* Featured full-width card, used for diagram-led case studies */
+.portfolio-item-wide {
+    grid-column: 1 / -1;
+}
+
+.portfolio-item-wide .portfolio-image {
+    height: 360px;
+}
+
+.portfolio-item-wide .portfolio-image img {
+    object-fit: contain;
+    background-color: var(--secondary-color);
+    padding: 1.5rem;
+}
+
+.portfolio-item-wide:hover .portfolio-image img {
+    transform: none;
+}
+
+/* Typographic hero for case studies that lead with a diagram rather than a photo */
+.project-hero-solid {
+    height: auto;
+    min-height: 46vh;
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: flex-end;
+}
+
+.project-hero-solid .project-hero-content {
+    position: static;
+    background: none;
+    padding: 4rem 3rem 3.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.project-hero-solid .project-tag {
+    background: rgba(253, 251, 247, 0.14);
+    margin-right: 0.5rem;
+}
+
+/* Diagrams carry small labels. Below tablet width they scroll sideways in
+   their own container rather than shrinking into illegibility. */
+.project-images-diagram {
+    grid-template-columns: 1fr;
+}
+
+@media (max-width: 768px) {
+    .project-images-diagram {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .project-images-diagram img {
+        min-width: 680px;
+    }
+
+    .project-images-diagram img:hover {
+        transform: none;
+    }
+}
+
+.project-note {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--beige);
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
 .portfolio-item {
     display: flex;
     flex-direction: column;

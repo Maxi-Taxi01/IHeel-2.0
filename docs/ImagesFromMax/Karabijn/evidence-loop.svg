@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" role="img" aria-labelledby="el-title el-desc">
+  <title id="el-title">A reinforcing loop where every arrow carries a confidence label</title>
+  <desc id="el-desc">Four causal steps form a closed loop. Each arrow is marked as quoted by a participant, aggregated across several statements, or inferred from theory, so a reader can see which links are safe to act on.</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #FDFBF7; }
+      .lbl { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #2C2420; }
+      .muted { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #786C61; }
+      .kicker { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #786C61; letter-spacing: 2.4px; }
+      .node { fill: #ffffff; stroke: #2C2420; stroke-width: 2; }
+      .arr-strong { stroke: #2C2420; stroke-width: 3; fill: none; }
+      .arr-mid { stroke: #786C61; stroke-width: 3; fill: none; stroke-dasharray: 10 6; }
+      .arr-weak { stroke: #B9AFA3; stroke-width: 3; fill: none; stroke-dasharray: 3 7; stroke-linecap: round; }
+      .tag { font-family: 'Segoe UI', Tahoma, sans-serif; font-size: 12.5px; letter-spacing: 1.2px; }
+    </style>
+    <marker id="hStrong" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 11 6 L 0 11 z" fill="#2C2420"/>
+    </marker>
+    <marker id="hMid" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 11 6 L 0 11 z" fill="#786C61"/>
+    </marker>
+    <marker id="hWeak" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 11 6 L 0 11 z" fill="#B9AFA3"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" width="1200" height="660"/>
+
+  <text class="kicker" x="60" y="52" font-size="13">EVERY ARROW IS A CLAIM. SOMEONE HAS TO OWN IT.</text>
+
+  <!-- nodes -->
+  <g>
+    <rect class="node" x="392" y="96" width="256" height="72" rx="4"/>
+    <text class="lbl" x="520" y="132" font-size="17" font-weight="600" text-anchor="middle">Visible neglect</text>
+    <text class="muted" x="520" y="152" font-size="13" text-anchor="middle">step 1</text>
+  </g>
+  <g>
+    <rect class="node" x="760" y="278" width="256" height="72" rx="4"/>
+    <text class="lbl" x="888" y="314" font-size="17" font-weight="600" text-anchor="middle">Feeling unsafe</text>
+    <text class="muted" x="888" y="334" font-size="13" text-anchor="middle">step 2</text>
+  </g>
+  <g>
+    <rect class="node" x="392" y="462" width="256" height="72" rx="4"/>
+    <text class="lbl" x="520" y="498" font-size="17" font-weight="600" text-anchor="middle">Staying indoors</text>
+    <text class="muted" x="520" y="518" font-size="13" text-anchor="middle">step 3</text>
+  </g>
+  <g>
+    <rect class="node" x="24" y="278" width="256" height="72" rx="4"/>
+    <text class="lbl" x="152" y="314" font-size="17" font-weight="600" text-anchor="middle">Fewer eyes on the street</text>
+    <text class="muted" x="152" y="334" font-size="13" text-anchor="middle">step 4</text>
+  </g>
+
+  <!-- arrows -->
+  <path class="arr-strong" marker-end="url(#hStrong)" d="M 648 148 C 742 168 782 218 810 268"/>
+  <path class="arr-strong" marker-end="url(#hStrong)" d="M 866 350 C 838 414 754 462 656 486"/>
+  <path class="arr-mid" marker-end="url(#hMid)" d="M 392 494 C 292 470 218 414 178 358"/>
+  <path class="arr-weak" marker-end="url(#hWeak)" d="M 138 278 C 118 200 236 122 386 118"/>
+
+  <!-- arrow labels -->
+  <g>
+    <rect x="694" y="176" width="150" height="26" rx="13" fill="#2C2420"/>
+    <text class="tag" x="769" y="194" fill="#FDFBF7" text-anchor="middle">QUOTED · P8</text>
+  </g>
+  <g>
+    <rect x="742" y="418" width="150" height="26" rx="13" fill="#2C2420"/>
+    <text class="tag" x="817" y="436" fill="#FDFBF7" text-anchor="middle">QUOTED · P4 P9</text>
+  </g>
+  <g>
+    <rect x="196" y="428" width="164" height="26" rx="13" fill="#786C61"/>
+    <text class="tag" x="278" y="446" fill="#FDFBF7" text-anchor="middle">AGGREGATED</text>
+  </g>
+  <g>
+    <rect x="150" y="150" width="140" height="26" rx="13" fill="#ffffff" stroke="#B9AFA3" stroke-width="2"/>
+    <text class="tag" x="220" y="168" fill="#786C61" text-anchor="middle">INFERRED</text>
+  </g>
+
+  <!-- centre -->
+  <text class="lbl" x="520" y="308" font-size="26" font-weight="700" text-anchor="middle">R1</text>
+  <text class="muted" x="520" y="334" font-size="14" text-anchor="middle">reinforcing</text>
+
+  <!-- legend -->
+  <g transform="translate(60,596)">
+    <line class="arr-strong" x1="0" y1="0" x2="46" y2="0" marker-end="url(#hStrong)"/>
+    <text class="lbl" x="58" y="5" font-size="13.5">Said by a participant</text>
+    <line class="arr-mid" x1="256" y1="0" x2="302" y2="0" marker-end="url(#hMid)"/>
+    <text class="lbl" x="314" y="5" font-size="13.5">Aggregated across statements</text>
+    <line class="arr-weak" x1="616" y1="0" x2="662" y2="0" marker-end="url(#hWeak)"/>
+    <text class="lbl" x="674" y="5" font-size="13.5">Inferred from theory, still unproven</text>
+  </g>
+</svg>

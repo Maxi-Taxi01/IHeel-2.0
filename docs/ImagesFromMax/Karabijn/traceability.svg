@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="tr-title tr-desc">
+  <title id="tr-title">Two linked data traces: a numbered sticker on the map and a matching answer card</title>
+  <desc id="tr-desc">A participant places a numbered sticker on a neighbourhood map and writes on an answer card carrying the same number, so spatial data and experience data stay connected.</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #FDFBF7; }
+      .panel { fill: #ffffff; stroke: #E8E4D9; stroke-width: 2; }
+      .grid { stroke: #E8E4D9; stroke-width: 1.5; }
+      .block { fill: #F0EBE5; }
+      .water { fill: #E4EAEC; }
+      .lbl { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #2C2420; }
+      .muted { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #786C61; }
+      .kicker { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #786C61; letter-spacing: 2.4px; }
+      .link { stroke: #786C61; stroke-width: 2; fill: none; stroke-dasharray: 6 5; }
+      .card { fill: #ffffff; stroke: #D8D2C6; stroke-width: 2; }
+      .ruled { stroke: #E8E4D9; stroke-width: 1.5; }
+      .pos { fill: #7C9A5B; }
+      .neg { fill: #C25B4E; }
+      .num { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #ffffff; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1200" height="620"/>
+
+  <text class="kicker" x="60" y="52" font-size="13">ONE PARTICIPANT · TWO MINUTES</text>
+
+  <!-- MAP PANEL -->
+  <rect class="panel" x="60" y="78" width="470" height="440" rx="4"/>
+  <text class="muted" x="84" y="110" font-size="13" letter-spacing="1.6">SPATIAL TRACE</text>
+  <text class="lbl" x="84" y="136" font-size="19" font-weight="600">Sticker on the map</text>
+
+  <!-- abstract map -->
+  <g transform="translate(84,158)">
+    <rect class="block" x="0" y="0" width="422" height="336" rx="3"/>
+    <rect class="water" x="0" y="126" width="422" height="26"/>
+    <g class="grid">
+      <line x1="0" y1="62" x2="422" y2="62"/>
+      <line x1="0" y1="206" x2="422" y2="206"/>
+      <line x1="0" y1="272" x2="422" y2="272"/>
+      <line x1="104" y1="0" x2="104" y2="336"/>
+      <line x1="222" y1="0" x2="222" y2="336"/>
+      <line x1="330" y1="0" x2="330" y2="336"/>
+    </g>
+    <g fill="#ffffff" opacity="0.75">
+      <rect x="16" y="14" width="70" height="34" rx="2"/>
+      <rect x="124" y="14" width="80" height="34" rx="2"/>
+      <rect x="244" y="78" width="70" height="34" rx="2"/>
+      <rect x="16" y="222" width="70" height="38" rx="2"/>
+      <rect x="244" y="288" width="70" height="34" rx="2"/>
+      <rect x="348" y="222" width="56" height="38" rx="2"/>
+    </g>
+
+    <!-- stickers -->
+    <g>
+      <circle class="pos" cx="152" cy="88" r="19"/>
+      <text class="num" x="152" y="95" font-size="16" text-anchor="middle">04</text>
+    </g>
+    <g>
+      <circle class="neg" cx="286" cy="176" r="19"/>
+      <text class="num" x="286" y="183" font-size="16" text-anchor="middle">07</text>
+    </g>
+    <g>
+      <circle class="pos" cx="62" cy="248" r="19"/>
+      <text class="num" x="62" y="255" font-size="16" text-anchor="middle">11</text>
+    </g>
+    <g opacity="0.42">
+      <circle class="neg" cx="360" cy="66" r="15"/>
+      <circle class="pos" cx="200" cy="292" r="15"/>
+      <circle class="neg" cx="98" cy="160" r="15"/>
+    </g>
+  </g>
+
+  <g class="lbl" font-size="13">
+    <circle class="pos" cx="86" cy="546" r="9"/>
+    <text x="102" y="551">Green: a place that works</text>
+    <circle class="neg" cx="290" cy="546" r="9"/>
+    <text x="306" y="551">Red: a place that is avoided</text>
+  </g>
+
+  <!-- LINKS -->
+  <path class="link" d="M 530 254 C 592 254 598 214 660 214"/>
+  <path class="link" d="M 530 342 C 592 342 598 330 660 330"/>
+  <path class="link" d="M 530 414 C 592 414 598 446 660 446"/>
+  <text class="muted" x="595" y="132" font-size="13" text-anchor="middle" letter-spacing="1.6">SAME NUMBER</text>
+  <line x1="536" y1="152" x2="654" y2="152" stroke="#D8D2C6" stroke-width="2"/>
+
+  <!-- CARDS PANEL -->
+  <rect class="panel" x="660" y="78" width="480" height="440" rx="4"/>
+  <text class="muted" x="684" y="110" font-size="13" letter-spacing="1.6">EXPERIENCE TRACE</text>
+  <text class="lbl" x="684" y="136" font-size="19" font-weight="600">Their own words on a card</text>
+
+  <g>
+    <rect class="card" x="684" y="170" width="432" height="88" rx="3"/>
+    <circle class="pos" cx="716" cy="214" r="17"/>
+    <text class="num" x="716" y="220" font-size="14" text-anchor="middle">04</text>
+    <line class="ruled" x1="748" y1="204" x2="1092" y2="204"/>
+    <line class="ruled" x1="748" y1="226" x2="1092" y2="226"/>
+    <line class="ruled" x1="748" y1="248" x2="1004" y2="248"/>
+  </g>
+  <g>
+    <rect class="card" x="684" y="286" width="432" height="88" rx="3"/>
+    <circle class="neg" cx="716" cy="330" r="17"/>
+    <text class="num" x="716" y="336" font-size="14" text-anchor="middle">07</text>
+    <line class="ruled" x1="748" y1="320" x2="1092" y2="320"/>
+    <line class="ruled" x1="748" y1="342" x2="1048" y2="342"/>
+    <line class="ruled" x1="748" y1="364" x2="1092" y2="364"/>
+  </g>
+  <g>
+    <rect class="card" x="684" y="402" width="432" height="88" rx="3"/>
+    <circle class="pos" cx="716" cy="446" r="17"/>
+    <text class="num" x="716" y="452" font-size="14" text-anchor="middle">11</text>
+    <line class="ruled" x1="748" y1="436" x2="1092" y2="436"/>
+    <line class="ruled" x1="748" y1="458" x2="1020" y2="458"/>
+    <line class="ruled" x1="748" y1="480" x2="1092" y2="480"/>
+  </g>
+
+  <text class="muted" x="684" y="551" font-size="13">Blank cards, not pre-set options. Six words is enough.</text>
+</svg>

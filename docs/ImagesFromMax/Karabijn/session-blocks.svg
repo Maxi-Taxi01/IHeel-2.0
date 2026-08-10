@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="sb-title sb-desc">
+  <title id="sb-title">A ninety minute co-creation session where every block must produce a physical output</title>
+  <desc id="sb-desc">Five timed blocks. Each one states what participants do and what has to be on the table when it ends, so the facilitator can tell during the session whether the step worked.</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #FDFBF7; }
+      .lbl { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #2C2420; }
+      .muted { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #786C61; }
+      .kicker { font-family: 'Segoe UI', Tahoma, sans-serif; fill: #786C61; letter-spacing: 2.4px; }
+      .bar { fill: #2C2420; }
+      .bar-alt { fill: #786C61; }
+      .out { fill: #ffffff; stroke: #D8D2C6; stroke-width: 2; }
+      .tick { stroke: #D8D2C6; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1200" height="560"/>
+
+  <text class="kicker" x="60" y="52" font-size="13">90 MINUTES · 1 TO 4 PARTICIPANTS</text>
+  <text class="lbl" x="60" y="88" font-size="21" font-weight="600">If the output is not on the table, the block did not work</text>
+
+  <!-- timeline bar: 10 / 15 / 10 / 30 / 25 of 90 -->
+  <g transform="translate(60,128)">
+    <rect class="bar" x="0" y="0" width="120" height="46" rx="3"/>
+    <rect class="bar-alt" x="124" y="0" width="180" height="46" rx="3"/>
+    <rect class="bar" x="308" y="0" width="120" height="46" rx="3"/>
+    <rect class="bar-alt" x="432" y="0" width="360" height="46" rx="3"/>
+    <rect class="bar" x="796" y="0" width="284" height="46" rx="3"/>
+
+    <text class="lbl" x="60" y="29" font-size="14" fill="#FDFBF7" text-anchor="middle">10 min</text>
+    <text class="lbl" x="214" y="29" font-size="14" fill="#FDFBF7" text-anchor="middle">15 min</text>
+    <text class="lbl" x="368" y="29" font-size="14" fill="#FDFBF7" text-anchor="middle">10 min</text>
+    <text class="lbl" x="612" y="29" font-size="14" fill="#FDFBF7" text-anchor="middle">30 min</text>
+    <text class="lbl" x="938" y="29" font-size="14" fill="#FDFBF7" text-anchor="middle">25 min</text>
+
+    <g class="tick">
+      <line x1="0" y1="56" x2="0" y2="66"/>
+      <line x1="1080" y1="56" x2="1080" y2="66"/>
+    </g>
+    <text class="muted" x="0" y="84" font-size="12.5">0</text>
+    <text class="muted" x="1080" y="84" font-size="12.5" text-anchor="end">90</text>
+  </g>
+
+  <!-- blocks -->
+  <g transform="translate(60,238)">
+    <g>
+      <text class="lbl" x="0" y="0" font-size="16" font-weight="600">Arrive</text>
+      <text class="muted" x="0" y="24" font-size="13.5">Purpose, ground rules,</text>
+      <text class="muted" x="0" y="43" font-size="13.5">first names.</text>
+      <rect class="out" x="0" y="62" width="196" height="60" rx="3"/>
+      <text class="muted" x="14" y="84" font-size="11.5" letter-spacing="1.4">MUST PRODUCE</text>
+      <text class="lbl" x="14" y="106" font-size="13.5">Everyone has spoken once</text>
+    </g>
+
+    <g transform="translate(224,0)">
+      <text class="lbl" x="0" y="0" font-size="16" font-weight="600">Place stories</text>
+      <text class="muted" x="0" y="24" font-size="13.5">Where they already go,</text>
+      <text class="muted" x="0" y="43" font-size="13.5">and what makes it work.</text>
+      <rect class="out" x="0" y="62" width="196" height="60" rx="3"/>
+      <text class="muted" x="14" y="84" font-size="11.5" letter-spacing="1.4">MUST PRODUCE</text>
+      <text class="lbl" x="14" y="106" font-size="13.5">Clustered good and bad</text>
+    </g>
+
+    <g transform="translate(448,0)">
+      <text class="lbl" x="0" y="0" font-size="16" font-weight="600">Silent brainstorm</text>
+      <text class="muted" x="0" y="24" font-size="13.5">Written before anyone</text>
+      <text class="muted" x="0" y="43" font-size="13.5">talks in a group.</text>
+      <rect class="out" x="0" y="62" width="196" height="60" rx="3"/>
+      <text class="muted" x="14" y="84" font-size="11.5" letter-spacing="1.4">MUST PRODUCE</text>
+      <text class="lbl" x="14" y="106" font-size="13.5">Post-its from every person</text>
+    </g>
+
+    <g transform="translate(672,0)">
+      <text class="lbl" x="0" y="0" font-size="16" font-weight="600">Build the space</text>
+      <text class="muted" x="0" y="24" font-size="13.5">Zone cards, activities,</text>
+      <text class="muted" x="0" y="43" font-size="13.5">house rules they write.</text>
+      <rect class="out" x="0" y="62" width="196" height="60" rx="3"/>
+      <text class="muted" x="14" y="84" font-size="11.5" letter-spacing="1.4">MUST PRODUCE</text>
+      <text class="lbl" x="14" y="106" font-size="13.5">A laid-out plan and rules</text>
+    </g>
+
+    <g transform="translate(896,0)">
+      <text class="lbl" x="0" y="0" font-size="16" font-weight="600">Reality check</text>
+      <text class="muted" x="0" y="24" font-size="13.5">Three votes each, plus</text>
+      <text class="muted" x="0" y="43" font-size="13.5">one dealbreaker question.</text>
+      <rect class="out" x="0" y="62" width="196" height="60" rx="3"/>
+      <text class="muted" x="14" y="84" font-size="11.5" letter-spacing="1.4">MUST PRODUCE</text>
+      <text class="lbl" x="14" y="106" font-size="13.5">Ranked priorities</text>
+    </g>
+  </g>
+
+  <line x1="60" y1="424" x2="1140" y2="424" stroke="#E8E4D9" stroke-width="2"/>
+  <text class="muted" x="60" y="460" font-size="14">Written so a colleague can run it without me in the room.</text>
+</svg>
