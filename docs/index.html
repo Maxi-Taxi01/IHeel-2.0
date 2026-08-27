@@ -1,564 +1,202 @@
-<!DOCTYPE html>
-<html lang="nl">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Max Klok - Design Portfolio</title>
-    <meta name="description" content="Design Portfolio van Max Klok">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The portfolio of Max Klok: systemic, service and spatial design across research, co-design, furniture and housing.">
+  <title>Max Klok — Systemic &amp; Spatial Designer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Header/Navigatie -->
-    <header class="header">
-        <nav class="navbar">
-            <div class="container">
-                <h1 class="logo">MAX KLOK</h1>
-                <ul class="nav-menu">
-                    <li><a href="#about">Me</a></li>
-                    <li><a href="#karabijn">Karabijn</a></li>
-                    <li><a href="#stunt">Stunt</a></li>
-                    <li><a href="#vestige">Vestige</a></li>
-                    <li><a href="#cpc">CPC Housing</a></li>
-                    <li><a href="#personal">Personal</a></li>
-                </ul>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </nav>
-    </header>
+  <!--
+  THESIS: Max designs systems people can understand, adapt and own; the portfolio refuses unrelated project tiles without an intellectual throughline.
+  OWN-WORLD: Soft bone and graphite fields, teal/cobalt/coral evidence coding, condensed display type, fine rules and original project artefacts.
+  STORY: A recruiter meets the design identity, follows one Karabijn evidence thread from access to handover, then sees the same capability across physical and spatial work.
+  FIRST VIEWPORT: Slim navigation above an oversized left thesis, traceability evidence and six-stage line; the original integrated system map owns the right half.
+  FORM: Evidence Editorial, selected canon direction from concept seed 2bc8cedd, with a scroll-linked evidence route.
+  FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.
+  -->
+  <a class="skip-link" href="#main">Skip to work</a>
 
-        <!-- Hero Sectie -->
-        <section id="home" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <div class="hero-badge">Available for Graduation 2026</div>
-                    <h2 class="hero-title">Shaping<br>Future<br><span class="hero-title-accent">Realities</span></h2>
-                    <p class="hero-subtitle">I am a multidisciplinary designer focused on creating modular systems, functional aesthetics, and human-centric housing solutions.</p>
-                    <div class="hero-buttons">
-                        <a href="#work" class="btn-primary">View Work</a>
-                        <a href="#about" class="btn-secondary">About Me</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Max Klok, home">MAX KLOK</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Open menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="#about">Me</a><a href="#karabijn">Karabijn</a><a href="#stunt">STUNT</a>
+      <a href="#vestige">Vestige</a><a href="#cpc">CPC Housing</a><a href="#personal">Personal</a>
+    </nav>
+  </header>
 
-    <!-- About Sectie -->
-    <section id="about" class="about">
-            <div class="container">
-                <div class="about-grid">
-                    <div class="about-left">
-                        <div class="profile-image">
-                            <img src="ImagesFromMax/Max%20foto%27s/Possible%20profile%20picture%203.png" alt="Max Klok">
-                        </div>
-                        <div class="about-info">
-                            <div class="info-item">
-                                <span class="info-label">Name</span>
-                                <span class="info-value">MAX KLOK</span>
-                            </div>
-                            <div class="info-item">
-                                <span class="info-label">Age</span>
-                                <span class="info-value">25 Years</span>
-                            </div>
-                            <div class="info-item">
-                                <span class="info-label">Nationality</span>
-                                <span class="info-value">DUTCH</span>
-                            </div>
-                            <div class="info-item">
-                                <span class="info-label">Location</span>
-                                <span class="info-value">Netherlands</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="about-right">
-                        <h1 class="about-name">Max Klok</h1>
-                        <h2 class="about-role">Industrial Design Engineer</h2>
-                        <div class="about-quote">
-                            <p>"Making life easier and more fun."</p>
-                        </div>
-                        <p class="about-text">
-                            I am a creative and inquisitive collaborator with a passion for architectural aesthetics and functional engineering. My hobbies include 3D printing, designing complex geometries, and constantly learning new skills to push the boundaries of what is possible in physical product design.
-                        </p>
-                    
-                        <div class="education">
-                            <h3>Education</h3>
-                            <div class="timeline">
-                                <div class="timeline-item active">
-                                    <span class="timeline-date">2022 — NOW</span>
-                                    <span class="timeline-title">Industrial Design Engineering</span>
-                                    <span class="timeline-subtitle">Haagse Hogeschool</span>
-                                </div>
-                                <div class="timeline-item">
-                                    <span class="timeline-date">2020 — 2022</span>
-                                    <span class="timeline-title">Architecture</span>
-                                    <span class="timeline-subtitle">TU Delft</span>
-                                </div>
-                                <div class="timeline-item">
-                                    <span class="timeline-date">2013 — 2020</span>
-                                    <span class="timeline-title">Pre-University Education</span>
-                                    <span class="timeline-subtitle">OSG Erasmus Almelo</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skills">
-                            <h2 style="border-bottom: 1px solid #000; padding-bottom: 10px;">Skills</h2>
-                            <p style="margin-top: 10px; margin-bottom: 20px; font-size: 20px; text-align: left;">Digital & Technical</p>
-                            <div class="skills-grid digital-skills">
-                                <div class="skill-item digital-skill"><span>CAD (Rhino 3D)</span><span class="skill-years">5+ Years</span></div>
-                                <div class="skill-item digital-skill"><span>Grasshopper</span><span class="skill-years">3+ Years</span></div>
-                                <div class="skill-item digital-skill"><span>3D Printing</span><span class="skill-years">5+ Years</span></div>
-                                <div class="skill-item digital-skill"><span>Rendering</span><span class="skill-years">5+ Years</span></div>
-                                <div class="skill-item digital-skill"><span>Adobe Suite (PS, InDesign)</span><span class="skill-years">5+ Years</span></div>
-                            </div>
-                            <p style="margin-top: 20px; margin-bottom: 20px; font-size: 20px; text-align: left;">Personal</p>
-                            <div class="skills-grid">
-                                <div class="skill-item personal-skill">Creative</div>
-                                <div class="skill-item personal-skill">Inquisitive</div>
-                                <div class="skill-item personal-skill">Team Player</div>
-                                <div class="skill-item personal-skill">Collaborator</div>
-                                <div class="skill-item personal-skill">Architectural Knowledge</div>
-                                <div class="skill-item personal-skill">Drive</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Portfolio Grid -->
-        <section id="work" class="portfolio">
-            <div class="container">
-                <h2 class="section-title">Selected Work</h2>
-                <div class="portfolio-grid">
-                    <!-- KARABIJN Internship -->
-                    <div class="portfolio-item portfolio-item-wide">
-                        <div class="portfolio-image">
-                            <img src="ImagesFromMax/Karabijn/traceability.svg" alt="Karabijn - Research method design">
-                            <div class="portfolio-overlay">
-                                <div class="portfolio-info">
-                                    <span class="project-tag">Service Design Internship</span>
-                                    <h3>TWO MINUTES ON THE STREET</h3>
-                                    <p>Designing a research method people would actually stop for, and a system map you can argue with.</p>
-                                    <a href="#karabijn" class="project-link">View Project →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- STUNT Project -->
-                    <div class="portfolio-item portfolio-item-large">
-                        <div class="portfolio-image">
-                            <img src="ImagesFromMax/Stunt%20project%20images/Stunt%20render%20final%20product.jpg" alt="STUNT - Recycled Plastic Design">
-                            <div class="portfolio-overlay">
-                                <div class="portfolio-info">
-                                    <span class="project-tag">Scale UpCycle</span>
-                                    <h3>STUNT</h3>
-                                    <p>Developing artefacts from recycled plastic sheets to popularize circularity among youth.</p>
-                                    <a href="#stunt" class="project-link">View Project →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- VESTIGE Project -->
-                    <div class="portfolio-item">
-                        <div class="portfolio-image">
-                            <img src="ImagesFromMax/New%20circular%20design%20furniture%20brand%20images/Circular%20furniture%20final%20product.png" alt="VESTIGE - Modular Furniture">
-                            <div class="portfolio-overlay">
-                                <div class="portfolio-info">
-                                    <span class="project-tag">Circular Design</span>
-                                    <h3>VESTIGE</h3>
-                                    <p>Redefining furniture for the circular economy through modular, sustainable design.</p>
-                                    <a href="#vestige" class="project-link">View Project →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- CPC Housing Project -->
-                    <div class="portfolio-item">
-                        <div class="portfolio-image">
-                            <img src="ImagesFromMax/CPC%20housing%20images/Final%20product%20photo%204%20%282%29.png" alt="CPC Housing">
-                            <div class="portfolio-overlay">
-                                <div class="portfolio-info">
-                                    <span class="project-tag">Architecture</span>
-                                    <h3>CPC HOUSING</h3>
-                                    <p>Redefining urban living through shared spaces and sustainable materials.</p>
-                                    <a href="#cpc" class="project-link">View Project →</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        </section>
-
-    <!-- KARABIJN Internship Detail -->
-    <section id="karabijn" class="project-detail">
-        <div class="project-hero project-hero-solid">
-            <div class="project-hero-content">
-                <span class="project-tag">Service Design Internship</span>
-                <span class="project-tag">Systems Thinking</span>
-                <h1>TWO MINUTES ON THE STREET</h1>
-                <p>Designing a research method people would actually stop for, and a system map you can argue with.</p>
-            </div>
-        </div>
-        <div class="container">
-            <div class="project-content">
-                <div class="project-sidebar">
-                    <h3>Project Info</h3>
-                    <div class="project-meta">
-                        <div><span>ROLE</span><strong>Service Design Intern</strong></div>
-                        <div><span>ORGANISATION</span><strong>Karabijn, Rotterdam</strong></div>
-                        <div><span>FOCUS</span><strong>Qualitative research, systems mapping, facilitation design</strong></div>
-                        <div><span>METHODS</span><strong>Field research, open and axial coding, causal loop diagrams, co-creation</strong></div>
-                        <div><span>DURATION</span><strong>20 Weeks, 2026</strong></div>
-                    </div>
-                </div>
-                <div class="project-main">
-                    <h2>Nobody owes a stranger fifteen minutes</h2>
-                    <p>Karabijn works on social problems that no single organisation can solve alone. I spent twenty weeks there on the part of that work that breaks most easily: the distance between what a resident says on the pavement and what a project team is willing to act on.</p>
-                    <p>The brief looked like a research task. It was really an access problem. A standard street interview asks an older resident to stop, concentrate, and produce a considered opinion for someone holding a clipboard. Most people say no, and the ones who say yes are already the people most comfortable talking to institutions. That bias was going to end up baked into everything downstream.</p>
-
-                    <h3>So I stopped asking and started inviting</h3>
-                    <p>The tool became a fixed stand with a large printed map of the neighbourhood, blank answer cards, numbered green and red stickers, and coffee on the table. You place a green sticker on a place that works for you and a red one on a place you avoid, then say in your own words why. Two minutes, one screening question, no preparation.</p>
-                    <p>Three decisions carry it. Blank cards instead of pre-printed options, because people use words you would never have thought to print. A fixed position the interviewer never leaves, which turns a researcher chasing respondents into something closer to a market stall. And numbered stickers that pair with numbered cards.</p>
-
-                    <div class="project-images project-images-diagram">
-                        <img src="ImagesFromMax/Karabijn/traceability.svg" alt="A numbered sticker on the map and an answer card carrying the same number">
-                    </div>
-                    <p>That last one is the quiet piece of engineering. The sticker records <strong>where</strong>. The card records <strong>why</strong>. The shared number is what lets you put them back together weeks later during coding, which means a claim in the final analysis can always be walked back to one card in one box.</p>
-
-                    <h3>Three versions, and what each one fixed</h3>
-                    <ul class="features-list">
-                        <li>
-                            <h4>v1 made it possible</h4>
-                            <p>Two minutes, one combined poster, cards and a collection box. Proved people would stop.</p>
-                        </li>
-                        <li>
-                            <h4>v2 made it transferable</h4>
-                            <p>Named stand locations, transport and material logistics, numbered stickers, explicit operating steps. A colleague could now run it without me.</p>
-                        </li>
-                        <li>
-                            <h4>v3 made it reliable</h4>
-                            <p>Consent wording, sticker to card traceability, a same-day sorting procedure. The dataset became clean enough to code.</p>
-                        </li>
-                    </ul>
-
-                    <div class="section-divider">
-                        <span>FROM CARDS TO A SYSTEM</span>
-                    </div>
-
-                    <h3>Every arrow is a claim, and someone has to own it</h3>
-                    <p>The field material was coded inductively into open codes, then grouped into a small set of axial categories, then translated into reinforcing loops that show how the problems feed each other rather than just listing them.</p>
-                    <p>Partway through I noticed I was drawing arrows because the diagram wanted a line there, not because anyone had said the thing. So I added a rule and applied it to every single link: did a participant say this, did I aggregate it across several statements, or did I take it from theory?</p>
-
-                    <div class="project-images project-images-diagram">
-                        <img src="ImagesFromMax/Karabijn/evidence-loop.svg" alt="A four step reinforcing loop where each arrow is labelled as quoted, aggregated or inferred">
-                    </div>
-                    <p>The map got less tidy and much more useful. Alongside it I wrote a review that goes step by step and marks each link with its confidence level and a note wherever the claim leans on interpretation. One loop had a step the data actively argued against. I left it in and labelled it unproven rather than deleting the inconvenience, and wrote the follow-up questions that would settle it.</p>
-                    <p>That is the part I am proudest of. A diagram that hides its weak links looks more convincing and is worth less, because the next person has to redo your thinking before they can trust any of it.</p>
-
-                    <div class="section-divider">
-                        <span>DESIGNING FOR HANDOVER</span>
-                    </div>
-
-                    <h3>A method is only professional when it survives without you</h3>
-                    <p>The final phase produced a ninety minute co-creation session for young people helping shape a space of their own. The design constraint had changed: I was no longer building something I would run, I was building something a colleague would run after I left.</p>
-
-                    <div class="project-images project-images-diagram">
-                        <img src="ImagesFromMax/Karabijn/session-blocks.svg" alt="Five timed session blocks, each with a required physical output">
-                    </div>
-                    <p>Every block states an objective, a participant action and an expected output. Not a feeling, an artefact. Clustered qualities on the table. Post-its from every person. Three ranked votes and a named dealbreaker. If the artefact is not there, the facilitator knows the block failed while there is still time to fix it, instead of finding out in the analysis.</p>
-
-                    <h3>What I took from it</h3>
-                    <p>I came in thinking good design research meant generating insight. I left convinced the harder and more valuable half is making the route from a person's sentence to a project's claim inspectable, so that someone else can check it, disagree with it, and build on it.</p>
-                    <p>It also changed how I design for people who owe me nothing. Access and atmosphere are not the friendly packaging around research quality. They are part of it.</p>
-
-                    <p class="project-note">Case study describes method and my role. Project findings, client materials and participant data are not reproduced here.</p>
-                </div>
-            </div>
-        </div>
+  <main id="main">
+    <section class="portfolio-intro section-pad" aria-labelledby="portfolio-title">
+      <div class="intro-copy">
+        <h1 id="portfolio-title">Designing systems<br>people can <em>own.</em></h1>
+        <p class="intro-deck">I’m Max Klok. I design tools, products and spaces for situations where one fixed answer is not enough. I like finding out how things connect, then making that logic clear enough for other people to use.</p>
+      </div>
+      <div class="identity-thread" aria-label="Design approach">
+        <span>People</span><i aria-hidden="true"></i><span>Evidence</span><i aria-hidden="true"></i>
+        <span>Systems</span><i aria-hidden="true"></i><span>Ownership</span>
+      </div>
     </section>
 
-        <!-- STUNT Project Detail -->
-    <section id="stunt" class="project-detail">
-        <div class="project-hero">
-            <img src="ImagesFromMax/Stunt%20project%20images/ChatGPT%20Image%2021%20dec%202025%2C%2014_43_57.png" alt="STUNT Project">
-            <div class="project-hero-content">
-                <span class="project-tag">Scale UpCycle</span>
-                <h1>STUNT</h1>
-                <p>Developing artefacts from recycled plastic sheets to popularize circularity among youth.</p>
-            </div>
-        </div>
-        <div class="container">
-            <div class="project-content">
-                <div class="project-sidebar">
-                    <h3>Project Info</h3>
-                    <div class="project-meta">
-                        <div><span>ROLE</span><strong>Lead Product Designer</strong></div>
-                        <div><span>CLIENT</span><strong>Stichting Stunt & The Upcycle</strong></div>
-                        <div><span>TOOLS</span><strong>Rhino 3D, Operating CNC Machine, User testing, VCarve, Laser cutter</strong></div>
-                        <div><span>DURATION</span><strong>15 Weeks</strong></div>
-                    </div>
-                </div>
-                <div class="project-main">
-                    <h2>From Waste to Wonder: Inclusive Design with Recycled Plastics</h2>
-                    <p>This project is part of the "Scale UpCycle" initiative, a collaboration between The Hague University of Applied Sciences and Stichting Stunt. Stunt provides job opportunities for people reintegrating into the workforce, including a workshop that transforms plastic waste into high-quality sheets.</p>
-                    <p>The assignment was to <strong>conceptualize and develop artefacts</strong> using these 10mm recycled HDPE sheets. The core goal was to enhance a product configurator that enables kids to design their own toys or appliances effortlessly, thereby popularizing the concept of plastic recycling through active participation.</p>
-                    
-                    <div class="project-images">
-                        <img src="ImagesFromMax/Stunt%20project%20images/Stunt%20dotvoting%20(1).jpg" alt="STUNT Process">
-                        <img src="ImagesFromMax/Stunt%20project%20images/Stunt%20manufacturing%201.jpg" alt="STUNT Result">
-                    </div>
-                    
-                    <h3>Inclusivity & Co-Creation</h3>
-                    <p>A key requirement was inclusivity. We conducted focus group workshops with our targetgroup to understand how children interact with design tools. The challenge was to create a system that fits the constraints of Stunt's CNC capabilities while giving users enough creative freedom to feel ownership over their creations.</p>
-                    
-                    <div class="project-images">
-                        <img src="ImagesFromMax/Stunt%20project%20images/ChatGPT%20Image%2023%20dec%202025%2C%2012_56_15.png" alt="Inclusivity Workshop">
-                        <img src="ImagesFromMax/Stunt%20project%20images/ChatGPT%20Image%2023%20dec%202025%2C%2012_56_20.png" alt="Co-Creation Process">
-                    </div>
-                    
-                    <h3>The Solution</h3>
-                    <h4>Tangible Interface for Co-Creation</h4>
-                    <div class="project-images">
-                        <img src="ImagesFromMax/Stunt%20project%20images/ChatGPT%20Image%2021%20dec%202025%2C%2014_43_57.png" alt="The Solution">
-                        <img src="ImagesFromMax/Stunt%20project%20images/Stunt%20final%20product.jpg" alt="STUNT Final Product">
-                        <img src="ImagesFromMax/Stunt%20project%20images/Stunt%20render%20final%20product.jpg" alt="STUNT Render">
-                    </div>
-                    
-                    <h3>Impact & Outcome</h3>
-                    <p>The project demonstrated that when given the right tools, "non-designers" can create highly functional and creative spatial layouts. The STUNT prototype was successfully tested with 15 users, resulting in 5 distinct park designs that were deemed viable for construction.</p>
-                </div>
-            </div>
-        </div>
+    <section class="about section-pad section-rule" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="section-index">00 · ABOUT</p>
+        <h2 id="about-title">I make complexity usable.</h2>
+      </div>
+      <p class="large-copy">I work across research, product design and spatial design. The project changes, but my role is usually the same: ask the awkward questions, map what is really happening and turn it into something people can work with.</p>
+      <img class="about-portrait" src="assets/optimized/max-klok-portrait.webp" alt="Portrait of Max Klok" loading="lazy">
     </section>
 
-    <!-- VESTIGE Project Detail -->
-    <section id="vestige" class="project-detail">
-        <div class="project-hero">
-            <img src="ImagesFromMax/New%20circular%20design%20furniture%20brand%20images/Circular%20furniture%20final%20product.png" alt="VESTIGE Project">
-            <div class="project-hero-content">
-                <span class="project-tag">Circular Design</span>
-                <h1>VESTIGE</h1>
-                <p class="project-tagline">"Ascend your space with seamless storage solutions, uniting strength and tranquility through modular design."</p>
-            </div>
-        </div>
-        <div class="container">
-            <div class="project-content">
-                <div class="project-sidebar">
-                    <h3>Project Info</h3>
-                    <div class="project-meta">
-                        <div><span>Target Audience</span><strong>Millennials & Gen Z</strong></div>
-                        <div><span>Material</span><strong>Sustainable Multiplex Wood</strong></div>
-                        <div><span>Key Principles</span><strong>Design for Disassembly, Closed Loop</strong></div>
-                    </div>
-                </div>
-                <div class="project-main">
-                    <h2>Redefining furniture for the circular economy</h2>
-                    <p>80.2% of "fast furniture" ends up in landfills. This disposable culture is driven by low-quality materials and inseparable components that make recycling impossible.</p>
-                    <p><strong>VESTIGE</strong> bridges the gap between affordable fast furniture and premium eco-design. It is a modular system designed for longevity, repairability, and total disassembly, targeting a generation that values sustainability but lacks budget-friendly options.</p>
-                    
-                    <h3>Modularity meets Serenity</h3>
-                    <ul class="features-list">
-                        <li>
-                            <h4>Design for Disassembly</h4>
-                            <p>Every component can be separated, repaired, or recycled.</p>
-                        </li>
-                        <li>
-                            <h4>Material Honesty</h4>
-                            <p>Exposed joinery and natural finishes celebrate the sustainable materials.</p>
-                        </li>
-                        <li>
-                            <h4>Life-Cycle Adaptability</h4>
-                            <p>As users move or their needs change, Vestige adapts with them.</p>
-                        </li>
-                    </ul>
-
-                    <div class="section-divider">
-                        <span>THE PROCESS</span>
-                    </div>
-                    
-                    <div class="project-images process-images">
-                        <figure class="process-step">
-                            <img src="ImagesFromMax/New%20circular%20design%20furniture%20brand%20images/Circular%20furniture%20braindrawing.png" alt="VESTIGE Braindrawing">
-                            <figcaption>Ideate</figcaption>
-                        </figure>
-                        <figure class="process-step">
-                            <img src="ImagesFromMax/New%20circular%20design%20furniture%20brand%20images/Circular%20furniture%20prototypes.png" alt="VESTIGE Prototypes">
-                            <figcaption>Prototype</figcaption>
-                        </figure>
-                    </div>
-                    <div class="project-images process-images process-images-bottom">
-                        <figure class="process-step">
-                            <img src="ImagesFromMax/New%20circular%20design%20furniture%20brand%20images/Circular%20furniture%20explo.png" alt="VESTIGE Exploded View">
-                            <figcaption>Realize</figcaption>
-                        </figure>
-                        <figure class="process-step">
-                            <img src="ImagesFromMax/New%20circular%20design%20furniture%20brand%20images/Circular%20furniture%20poster.jpg" alt="VESTIGE Poster">
-                            <figcaption>Product</figcaption>
-                        </figure>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="selected-work section-pad section-rule" aria-labelledby="selected-title">
+      <header class="section-heading"><p class="section-index">SELECTED WORK · 2023–2026</p><h2 id="selected-title">The same question, five projects.</h2></header>
+      <div class="work-grid">
+        <a class="work-card work-card-feature" href="#karabijn">
+          <img src="ImagesFromMax/Karabijn/system-maps/all-interviews.svg" alt="Integrated Pulse Rubroek system map">
+          <span class="work-meta">01 · SOCIAL SYSTEMS</span><strong>KARABIJN / PULSE RUBROEK</strong>
+          <p>Street research, system mapping and a handover the team could use.</p>
+        </a>
+        <a class="work-card" href="#stunt"><img src="assets/optimized/stunt-hero.webp" alt="STUNT configurable playground concept" loading="lazy"><span class="work-meta">02 · CONFIGURABLE SYSTEMS</span><strong>STUNT</strong></a>
+        <a class="work-card" href="#vestige"><img src="assets/optimized/vestige-hero.webp" alt="Vestige modular circular furniture" loading="lazy"><span class="work-meta">03 · MODULAR SYSTEMS</span><strong>VESTIGE</strong></a>
+        <a class="work-card" href="#cpc"><img src="assets/optimized/cpc-hero.webp" alt="CPC Housing spatial model" loading="lazy"><span class="work-meta">04 · COMMUNAL SYSTEMS</span><strong>CPC HOUSING</strong></a>
+      </div>
     </section>
 
-    <!-- CPC Housing Project Detail -->
-    <section id="cpc" class="project-detail">
-        <div class="project-hero">
-            <img src="ImagesFromMax/CPC%20housing%20images/Final%20product%20photo%204%20%282%29.png" alt="CPC Housing">
-            <div class="project-hero-content">
-                <span class="project-tag">Architecture</span>
-                <span class="project-tag">Collective Living</span>
-                <h1>CPC HOUSING</h1>
-                <p>Redefining urban living through shared spaces, sustainable materials, and a focus on community interaction.</p>
-            </div>
+    <article class="case-study karabijn" id="karabijn">
+      <section class="case-hero section-pad dark-section">
+        <span class="case-watermark" aria-hidden="true">KARABIJN</span>
+        <div class="case-hero-copy">
+          <p class="eyebrow">20 WEEK INTERNSHIP · KARABIJN · ROTTERDAM</p>
+          <h2>Designing inside<br>a <em>system.</em></h2>
+          <p class="hero-summary">I spent twenty weeks working out how a two-minute conversation on the street could still hold up weeks later in a project meeting.</p>
+          <dl class="project-facts"><div><dt>Role</dt><dd>Systemic designer &amp; researcher</dd></div><div><dt>Context</dt><dd>Pulse Rubroek</dd></div><div><dt>Focus</dt><dd>Care, liveability &amp; ownership</dd></div></dl>
         </div>
-        <div class="container">
-            <div class="project-content">
-                <div class="project-sidebar">
-                    <h3>Project Details</h3>
-                    <div class="project-meta">
-                        <div><span>Location</span><strong>Netherlands</strong></div>
-                        <div><span>Type</span><strong>Residential Complex</strong></div>
-                        <div><span>Product Type</span><strong>Personal</strong></div>
-                        <div><span>Area</span><strong>3830 m²</strong></div>
-                        <div><span>Year</span><strong>2022</strong></div>
-                    </div>
-                </div>
-                <div class="project-main">
-                    <h2>A Modern Collective</h2>
-                    <p>The CPC Housing project explores the balance between privacy and community. In an era where urban isolation is rising, this design proposes a "Collective Private Commission" model where residents actively shape their living environment.</p>
-                    <p>By utilizing large, open-plan communal areas like the central kitchen and living spaces, the building encourages spontaneous interaction while maintaining high-quality private quarters. The use of natural light and warm materials creates an inviting atmosphere that feels both modern and homey.</p>
-                    
-                    <h3>The Living Area</h3>
-                    <div class="project-images">
-                        <img src="ImagesFromMax/CPC%20housing%20images/CPC%20living%20room%20render.jpg" alt="CPC Living Room">
-                        <img src="ImagesFromMax/CPC%20housing%20images/CPC%20kitchen%20render.jpg" alt="CPC Kitchen">
-                    </div>
+        <button class="image-action system-hero-map" type="button" data-lightbox-src="ImagesFromMax/Karabijn/system-maps/all-interviews.svg" data-caption="Integrated map: 13 anonymised interviews consolidated into one system view.">
+          <img src="ImagesFromMax/Karabijn/system-maps/all-interviews.svg" alt="Complete integrated system map of Pulse Rubroek">
+          <span>Open complete map ↗</span>
+        </button>
+        <figure class="access-proof">
+          <img src="assets/optimized/karabijn-street-research.webp" alt="Max facilitating the neighbourhood research poster with residents in Rubroek">
+          <figcaption><strong>A REASON TO STOP.</strong> We stayed in one place, made the question visible and let people decide whether to join.</figcaption>
+        </figure>
+        <ol class="trajectory" aria-label="Project trajectory">
+          <li><b>01</b><strong>ACCESS</strong><span>Make it easy to stop and join.</span></li>
+          <li><b>02</b><strong>EVIDENCE</strong><span>Keep every answer tied to its place and source.</span></li>
+          <li><b>03</b><strong>PATTERNS</strong><span>Code the interviews without flattening them.</span></li>
+          <li><b>04</b><strong>SYSTEM</strong><span>Map links, loops and weak assumptions.</span></li>
+          <li><b>05</b><strong>CO-CREATION</strong><span>Bring the findings back into the room.</span></li>
+          <li><b>06</b><strong>HANDOVER</strong><span>Leave a method someone else can run.</span></li>
+        </ol>
+      </section>
 
-                    <h3>3D Printed Scale Model</h3>
-                    <div class="project-images">
-                        <img src="ImagesFromMax/CPC%20housing%20images/CPC%20FInal%20product%20photo.JPG.jpeg" alt="CPC 3D Printed Scale Model">
-                        <img src="ImagesFromMax/CPC%20housing%20images/Ground%20floor%20printed%20model.png" alt="CPC Ground Floor Printed Model">
-                    </div>
-                </div>
-            </div>
+      <section class="chapter section-pad evidence-section" aria-labelledby="street-title">
+        <header class="chapter-heading"><p class="section-index">01 · ACCESS</p><h3 id="street-title">Two Minutes on the Street</h3><p>Most street interviews favour people who are already comfortable talking to institutions. I needed a different way in.</p></header>
+        <div class="two-col">
+          <div class="prose"><p>I built a simple street stand with a large map of Rubroek, blank answer cards, green and red stickers and coffee. We set it up where people were already passing. No clipboard, no long introduction. Two minutes was enough.</p><p>A green sticker marked a place that worked; red marked somewhere people avoided. Each sticker shared a number with an answer card, so I could reconnect the location and the reason during analysis. It took three versions to get that small detail right.</p></div>
+          <figure class="evidence-figure"><img src="assets/optimized/karabijn-completed-poster.webp" alt="Completed Rubroek neighbourhood poster with numbered green and red location stickers" loading="lazy"><figcaption>The completed poster. Each numbered sticker points back to a card in the box.</figcaption></figure>
         </div>
+        <ol class="iterations"><li><b>V1</b><span>See if anyone stops</span></li><li><b>V2</b><span>Make the question easier to answer</span></li><li><b>V3</b><span>Link every sticker to its answer</span></li></ol>
+      </section>
+
+      <section class="editorial-bridge section-pad">
+        <p class="section-index">A CHANGE OF SCALE</p>
+        <h3>Designing inside a system</h3>
+        <p>Karabijn changed what I thought a design project could be. At first I kept looking for the thing I was supposed to make. But care and liveability in Rubroek were not going to shift because of one product. I had to understand the people, routines and organisations around the issue first. That took me from conversations on the street to coding interviews, drawing relationships and testing ways for people to work together. I wasn’t trying to make the complexity look tidy. I needed to make it clear enough to discuss, while still being able to point back to where every important claim came from.</p>
+      </section>
+
+      <section class="method section-pad dark-section" aria-labelledby="method-title">
+        <header class="chapter-heading"><p class="section-index">METHOD IN PRACTICE</p><h3 id="method-title">Explore → Reframe → Create → Catalyse</h3><p>I used these four phases to keep track of what I was doing and, just as importantly, what the project was not ready for yet.</p></header>
+        <div class="method-grid">
+          <article><b>01</b><h4>EXPLORE</h4><p>Talk to people where the issue is actually felt. Observe, ask and map.</p></article>
+          <article><b>02</b><h4>REFRAME</h4><p>Code the interviews, compare accounts and question the first explanation.</p></article>
+          <article><b>03</b><h4>CREATE</h4><p>Build research tools and sessions, then find out where they fall short.</p></article>
+          <article><b>04</b><h4>CATALYSE</h4><p>Write the method so the next facilitator does not have to start again.</p></article>
+        </div>
+        <div class="method-frame"><span>ORIENTATION &amp; VISION</span><span>CONNECTIONS &amp; RELATIONSHIPS</span><span>LEADERSHIP &amp; STORYTELLING</span><span>CONTINUING THE JOURNEY</span></div>
+      </section>
+
+      <section class="chapter section-pad" aria-labelledby="system-title">
+        <header class="chapter-heading"><p class="section-index">02–04 · EVIDENCE, PATTERNS, SYSTEM</p><h3 id="system-title">From Cards to a System</h3><p>I mapped every interview on its own first: nine residents and four care professionals. Together they contained 145 coded subjects. I combined the overlaps into 24 variables.</p></header>
+        <button class="image-action establishing-map" type="button" data-lightbox-src="ImagesFromMax/Karabijn/system-maps/all-interviews.svg" data-caption="Establishing view of the integrated system map."><img src="ImagesFromMax/Karabijn/system-maps/all-interviews.svg" alt="Establishing view of the complete integrated system"><span>Open interactive-scale view ↗</span></button>
+        <div class="map-details">
+          <figure class="map-crop crop-one"><img src="ImagesFromMax/Karabijn/system-maps/all-interviews.svg" alt="Detail crop of relationships within the combined system map"><figcaption>One variable can collect material from several interviews without hiding who said what.</figcaption></figure>
+          <figure class="map-crop crop-two"><img src="ImagesFromMax/Karabijn/system-maps/all-interviews.svg" alt="Detail crop showing reinforcing relationships"><figcaption>Some arrows were well supported. Others stayed on the map as questions to test.</figcaption></figure>
+        </div>
+        <div class="traceability-proof">
+          <div class="trace-stat"><strong>13</strong><span>interviews mapped individually</span></div><div class="trace-arrow" aria-hidden="true">→</div><div class="trace-stat"><strong>145</strong><span>coded subjects</span></div><div class="trace-arrow" aria-hidden="true">→</div><div class="trace-stat"><strong>24</strong><span>shared variables</span></div>
+        </div>
+        <div class="evidence-table-wrap"><table class="evidence-table"><caption>Examples from the traceability dataset</caption><thead><tr><th>Perspective</th><th>Code</th><th>What it keeps visible</th></tr></thead><tbody><tr><td>Resident</td><td>BUITEN</td><td>Experience of the outdoor environment</td></tr><tr><td>Resident</td><td>GEHOORD</td><td>Feeling heard in neighbourhood decisions</td></tr><tr><td>Care professional</td><td>WERKDRUK</td><td>Pressure shaping room for personal contact</td></tr><tr><td>Care professional</td><td>MAATWERK</td><td>Ability to respond to individual needs</td></tr></tbody></table></div>
+        <a class="text-link" href="karabijn-system-map.html" target="_blank" rel="noopener">Explore the standalone interactive system map <span>↗</span></a>
+      </section>
+
+      <section class="atlas section-pad pale-section" aria-labelledby="atlas-title">
+        <header class="chapter-heading"><p class="section-index">THE INTERVIEW ATLAS</p><h3 id="atlas-title">Keep the people inside the pattern.</h3><p>The combined map makes the research look cleaner than it was. I kept every individual map beside it so the team could always go back to the original account.</p></header>
+        <div class="atlas-grid">
+          <button class="image-action" type="button" data-lightbox-src="ImagesFromMax/Karabijn/system-maps/evelina.svg" data-caption="Individual interview system map: Evelina."><img src="ImagesFromMax/Karabijn/system-maps/evelina.svg" alt="Individual interview map for Evelina"><span>EVELINA · RESIDENT</span></button>
+          <button class="image-action" type="button" data-lightbox-src="ImagesFromMax/Karabijn/system-maps/dick.svg" data-caption="Individual interview system map: Dick."><img src="ImagesFromMax/Karabijn/system-maps/dick.svg" alt="Individual interview map for Dick"><span>DICK · RESIDENT</span></button>
+          <button class="image-action" type="button" data-lightbox-src="ImagesFromMax/Karabijn/system-maps/all-interviews-literal.svg" data-caption="Literal combined map before consolidation."><img src="ImagesFromMax/Karabijn/system-maps/all-interviews-literal.svg" alt="Literal combined interview map before consolidation"><span>LITERAL COMBINATION</span></button>
+        </div>
+      </section>
+
+      <section class="chapter section-pad evidence-rule" aria-labelledby="rule-title">
+        <header class="chapter-heading"><p class="section-index">A RULE FOR EVERY ARROW</p><h3 id="rule-title">Say when you are guessing.</h3></header>
+        <div class="two-col align-center"><img src="ImagesFromMax/Karabijn/evidence-loop.svg" alt="Evidence loop showing quoted, aggregated, inferred and uncertain relationships"><div class="prose"><p>An arrow based on a direct quote is not the same as one the team inferred. I labelled that difference. It made the map less certain, but much easier to challenge honestly.</p><ul class="legend"><li><i class="quoted"></i><span><b>Quoted:</b> said directly</span></li><li><i class="aggregated"></i><span><b>Repeated:</b> found in several accounts</span></li><li><i class="inferred"></i><span><b>Inferred:</b> our current best guess</span></li><li><i class="uncertain"></i><span><b>Uncertain:</b> still needs testing</span></li></ul></div></div>
+      </section>
+
+      <section class="co-production section-pad dark-section" aria-labelledby="cocreate-title">
+        <header class="chapter-heading"><p class="section-index">05 · CO-CREATION</p><h3 id="cocreate-title">Stop designing <em>for</em> people. Make it possible to design <em>together.</em></h3><p>Pulse treats young people as partners in the work, not as a group to consult once the plan is already made. That changes the designer’s job.</p></header>
+        <ol class="ownership-shift"><li><b>FOR</b><span>Someone else decides. People react.</span></li><li><b>WITH</b><span>Choices are made in the same room.</span></li><li><b>ENABLE</b><span>The method stays after the designer leaves.</span></li></ol>
+        <p class="method-note">I used this as a blunt test for every session: did people only answer my questions, or could they actually change what happened next?</p>
+      </section>
+
+      <section class="chapter section-pad handover" aria-labelledby="handover-title">
+        <header class="chapter-heading"><p class="section-index">06 · HANDOVER</p><h3 id="handover-title">A method another facilitator can run.</h3><p>I wrote each session so another facilitator could pick it up. Every block says what to prepare, what participants do and what needs to be on the table before moving on.</p></header>
+        <img class="session-blocks" src="ImagesFromMax/Karabijn/session-blocks.svg" alt="Transferable session structure from preparation to continuation" loading="lazy">
+        <div class="reflection"><p class="section-index">REFLECTION</p><blockquote>The map gets the attention. I think the more useful part was making it possible to trace a decision all the way back to one conversation.</blockquote><a class="text-link" href="https://maxi-taxi01.github.io/Pulse-Rubroek/" target="_blank" rel="noopener">Visit the original Pulse Rubroek project site <span>↗</span></a></div>
+      </section>
+    </article>
+
+    <section class="project-section section-pad dark-section" id="stunt" aria-labelledby="stunt-title">
+      <header class="project-header"><p class="section-index">02 · CONFIGURABLE SYSTEMS</p><h2 id="stunt-title">STUNT</h2><p>A modular play object developed with its users. The parts stay the same; the way they are used does not.</p></header>
+      <img class="project-hero" src="assets/optimized/stunt-hero.webp" alt="STUNT modular playground system" loading="lazy">
+      <div class="project-copy"><p>We used dot voting to choose a direction, then tested the parts at full scale. The final design does not tell children exactly what to do with it. That is the point.</p><dl class="project-facts"><div><dt>Capability</dt><dd>Co-design &amp; configuration</dd></div><div><dt>Outcome</dt><dd>Adaptable play system</dd></div></dl></div>
+      <div class="project-gallery"><img src="assets/optimized/stunt-voting.webp" alt="Children participating in dot voting" loading="lazy"><img src="assets/optimized/stunt-manufacturing.webp" alt="Manufacturing the STUNT system" loading="lazy"><img src="assets/optimized/stunt-final.webp" alt="Completed STUNT play system" loading="lazy"></div>
     </section>
 
-    <!-- Personal Projects Section -->
-    <section id="personal" class="personal-projects">
-        <div class="container">
-            <h2 class="section-title">Personal Projects</h2>
-            <p class="personal-intro">Beyond client work, I explore ideas driven by personal curiosity, from computational design experiments to speculative architecture. These projects reflect my passion for pushing creative and technical boundaries.</p>
-
-            <div class="personal-grid">
-                <!-- Beta RR 50 Scale Model -->
-                <div class="personal-card personal-card-featured">
-                    <div class="personal-card-image carousel-container" id="beta-carousel">
-                        <img class="carousel-main" src="ImagesFromMax/Beta/20260407_210519.jpg" alt="Beta RR 50 Track - 1/10 Scale Model">
-                        <button class="carousel-arrow carousel-prev" aria-label="Previous image">&#8249;</button>
-                        <button class="carousel-arrow carousel-next" aria-label="Next image">&#8250;</button>
-                        <div class="carousel-dots"></div>
-                    </div>
-                    <div class="personal-card-content">
-                        <span class="project-tag">3D Printing</span>
-                        <h3>Beta RR 50 Track 1/10 Scale Model</h3>
-                        <p>A fully 3D printed 1/10 scale replica of the Beta RR 50 Track supermotard. Every component, frame, wheels, bodywork, and details, was individually modeled in Rhino 3D and printed in multi-color to achieve a realistic, display-ready result.</p>
-                    </div>
-                    <div class="personal-card-gallery carousel-thumbs" data-carousel="beta-carousel">
-                        <img src="ImagesFromMax/Beta/20260407_210519.jpg" alt="Beta RR 50 Track - Side View" class="carousel-thumb active">
-                        <img src="ImagesFromMax/Beta/20260407_210523.jpg" alt="Beta RR 50 Track - Angle View" class="carousel-thumb">
-                        <img src="ImagesFromMax/Beta/Beta%20onderdelen%20studio.png" alt="Beta RR 50 Track - 3D Print Parts" class="carousel-thumb">
-                        <img src="ImagesFromMax/Beta/BETA_RR_Track_exploded.jpg" alt="Beta RR 50 Track - CAD Exploded View" class="carousel-thumb">
-                    </div>
-                </div>
-
-                <!-- 3D Printed Lamps -->
-                <div class="personal-card personal-card-featured">
-                    <div class="personal-card-image carousel-container" id="lamp-carousel">
-                        <img class="carousel-main" src="ImagesFromMax/Lamps/20260310_004609.jpg" alt="3D Printed Lamp - Wall Mount">
-                        <button class="carousel-arrow carousel-prev" aria-label="Previous image">&#8249;</button>
-                        <button class="carousel-arrow carousel-next" aria-label="Next image">&#8250;</button>
-                        <div class="carousel-dots"></div>
-                    </div>
-                    <div class="personal-card-content">
-                        <span class="project-tag">Product Design</span>
-                        <h3>3D Printed Lamp Collection</h3>
-                        <p>A self-designed modular lamp collection where the goal was to create interchangeable bases and lampshades. Through multiple iterations of 3D printing, I tested different connection methods between the base and shade to find the ideal fit. Each shade features flowing, swirled geometries that diffuse warm light beautifully, refined over several prototypes and available as table, wall-mounted, and pendant variations.</p>
-                    </div>
-                    <div class="personal-card-gallery carousel-thumbs" data-carousel="lamp-carousel">
-                        <img src="ImagesFromMax/Lamps/20260310_004609.jpg" alt="3D Printed Wall Lamp" class="carousel-thumb active">
-                        <img src="ImagesFromMax/Lamps/DSC02974.JPG" alt="3D Printed Table Lamp" class="carousel-thumb">
-
-                        <img src="ImagesFromMax/Lamps/20260226_074118.jpg" alt="3D Printed Lamp Close-up" class="carousel-thumb">
-                        <img src="ImagesFromMax/Lamps/WhatsApp%20Image%202026-03-11%20at%2021.30.46.jpeg" alt="3D Printed Ceiling Lamp" class="carousel-thumb">
-                    </div>
-                </div>
-
-                <!-- Computational Redesign District -->
-                <div class="personal-card">
-                    <div class="personal-card-image">
-                        <img src="ImagesFromMax/Computional%20redesign%20district%20images/1.png" alt="Computational Redesign District - Overview">
-                    </div>
-                    <div class="personal-card-content">
-                        <span class="project-tag">Computational Design</span>
-                        <h3>Computational Redesign District</h3>
-                        <p>An exploration of algorithmically generated urban layouts, using Grasshopper and parametric modeling to reimagine how districts could be designed for optimal livability and spatial flow.</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
+    <section class="project-section section-pad" id="vestige" aria-labelledby="vestige-title">
+      <header class="project-header"><p class="section-index">03 · MODULAR PHYSICAL SYSTEMS</p><h2 id="vestige-title">VESTIGE</h2><p>Circular furniture built from parts that can be taken apart and replaced instead of glued into one permanent object.</p></header>
+      <img class="project-hero" src="assets/optimized/vestige-hero.webp" alt="Vestige circular furniture final product" loading="lazy">
+      <div class="project-copy"><p>I kept the connections readable and tested them through sketches, small models and full prototypes. If one part wears out, the rest of the object should not become waste with it.</p><dl class="project-facts"><div><dt>Capability</dt><dd>Material research &amp; prototyping</dd></div><div><dt>Outcome</dt><dd>Demountable furniture system</dd></div></dl></div>
+      <div class="project-gallery"><img src="assets/optimized/vestige-braindrawing.webp" alt="Vestige early concept drawing" loading="lazy"><img src="assets/optimized/vestige-prototypes.webp" alt="Vestige prototypes" loading="lazy"><img src="assets/optimized/vestige-exploded.webp" alt="Exploded view of Vestige components" loading="lazy"></div>
     </section>
 
-    <!-- Contact Sectie --><section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Contact</h2>
-            <div class="contact-content">
-                <p>Interested in collaborating?</p>
-                <a href="mailto:contact@maxklok.nl" class="contact-button">Get in Touch</a>
-                
-                <div class="social-links">
-                    <a href="tel:+31616317598" aria-label="Phone">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M2.25 4.5A2.25 2.25 0 014.5 2.25h3.214a2.25 2.25 0 012.121 1.503l1.02 3.06a2.25 2.25 0 01-.511 2.318l-1.288 1.288a13.07 13.07 0 005.237 5.237l1.288-1.288a2.25 2.25 0 012.318-.511l3.06 1.02A2.25 2.25 0 0121.75 16.786V20.5a2.25 2.25 0 01-2.25 2.25h-.75C9.499 22.75 1.25 14.501 1.25 4.5v-.75A2.25 2.25 0 013.5 1.5h.75z"/>
-                        </svg>
-                    </a>
-                    <a href="mailto:Max@klok.org" aria-label="Email">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                            <path d="M3 5.25A2.25 2.25 0 015.25 3h13.5A2.25 2.25 0 0121 5.25v13.5A2.25 2.25 0 0118.75 21H5.25A2.25 2.25 0 013 18.75V5.25zm2.57.75L12 10.98 18.43 6H5.57zM19.5 7.13l-7.04 5.45a.75.75 0 01-.92 0L4.5 7.13v11.62c0 .41.34.75.75.75h13.5c.41 0 .75-.34.75-.75V7.13z"/>
-                        </svg>
-                    </a>
-                </div>
-            </div>
-        </div>
+    <section class="project-section section-pad dark-section" id="cpc" aria-labelledby="cpc-title">
+      <header class="project-header"><p class="section-index">04 · SPATIAL &amp; COMMUNAL SYSTEMS</p><h2 id="cpc-title">CPC HOUSING</h2><p>A housing proposal that makes room for privacy and for the everyday encounters that make shared living work.</p></header>
+      <img class="project-hero" src="assets/optimized/cpc-hero.webp" alt="CPC Housing physical model" loading="lazy">
+      <div class="project-copy"><p>I used routes, thresholds and shared rooms to control how often people meet. Residents can join in without every trip home turning into a social obligation.</p><dl class="project-facts"><div><dt>Capability</dt><dd>Spatial systems &amp; modelling</dd></div><div><dt>Outcome</dt><dd>Communal housing concept</dd></div></dl></div>
+      <div class="project-gallery"><img src="assets/optimized/cpc-living.webp" alt="CPC shared living room render" loading="lazy"><img src="assets/optimized/cpc-kitchen.webp" alt="CPC shared kitchen render" loading="lazy"><img src="assets/optimized/cpc-model.webp" alt="CPC ground-floor printed model" loading="lazy"></div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 Max Klok. All rights reserved.</p>
-        </div>
-    </footer>
+    <section class="personal section-pad" id="personal" aria-labelledby="personal-title">
+      <header class="section-heading"><p class="section-index">05 · PERSONAL EXPLORATIONS</p><h2 id="personal-title">Things I make to learn.</h2></header>
+      <div class="personal-grid">
+        <article class="personal-card carousel" data-carousel><div class="carousel-media"><button class="image-action" type="button" data-lightbox-src="assets/optimized/beta-01.webp" data-caption="Beta RR 50 scale-model exploration."><img src="assets/optimized/beta-01.webp" alt="Beta RR 50 scale model"></button><div class="carousel-controls"><button type="button" data-prev aria-label="Previous Beta image">←</button><span data-count>1 / 3</span><button type="button" data-next aria-label="Next Beta image">→</button></div></div><div><p class="section-index">PRECISION MODEL</p><h3>BETA RR 50</h3><p>I modelled and printed every visible part of this 1:10 motorcycle, then assembled the pieces as a working display model.</p></div><div class="carousel-sources" hidden><span data-src="assets/optimized/beta-01.webp" data-alt="Beta RR 50 scale model"></span><span data-src="assets/optimized/beta-02.webp" data-alt="Beta RR 50 angle view"></span><span data-src="assets/optimized/beta-exploded.webp" data-alt="Beta RR 50 exploded model"></span></div></article>
+        <article class="personal-card carousel" data-carousel><div class="carousel-media"><button class="image-action" type="button" data-lightbox-src="assets/optimized/lamp-01.webp" data-caption="Modular 3D-printed lamp study."><img src="assets/optimized/lamp-01.webp" alt="Modular 3D-printed lamp"></button><div class="carousel-controls"><button type="button" data-prev aria-label="Previous lamp image">←</button><span data-count>1 / 3</span><button type="button" data-next aria-label="Next lamp image">→</button></div></div><div><p class="section-index">LIGHT STUDIES</p><h3>MODULAR LAMPS</h3><p>I kept reprinting the connection between base and shade until the parts fitted cleanly and could still be swapped by hand.</p></div><div class="carousel-sources" hidden><span data-src="assets/optimized/lamp-01.webp" data-alt="3D-printed wall lamp"></span><span data-src="assets/optimized/lamp-02.webp" data-alt="3D-printed table lamp"></span><span data-src="assets/optimized/lamp-03.webp" data-alt="3D-printed lamp close-up"></span></div></article>
+        <article class="personal-card"><img src="assets/optimized/computational-district.webp" alt="Computational redesign district" loading="lazy"><div><p class="section-index">GENERATIVE SYSTEMS</p><h3>COMPUTATIONAL DISTRICT</h3><p>A district generated through a set of rules. Change the inputs and the plan changes with them.</p></div></article>
+      </div>
+    </section>
 
-    <!-- Image Lightbox Modal -->
-    <div id="image-modal" class="image-modal">
-        <span class="modal-close">&times;</span>
-        <img class="modal-image" src="" alt="">
-    </div>
+    <section class="contact section-pad dark-section" aria-labelledby="contact-title">
+      <h2 id="contact-title">Working on something<br><em>messy?</em></h2><a href="mailto:Max@klok.org" class="contact-link">Send me a message ↗</a>
+    </section>
+  </main>
 
-    <script src="script.js"></script>
+  <footer class="site-footer"><span>MAX KLOK · DESIGN PORTFOLIO</span><a href="#top">BACK TO TOP ↑</a></footer>
+
+  <dialog class="lightbox" aria-labelledby="lightbox-caption"><button type="button" class="lightbox-close" aria-label="Close image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button><div class="lightbox-stage"><img src="ImagesFromMax/Karabijn/system-maps/all-interviews.svg" alt=""><p id="lightbox-caption"></p></div></dialog>
 </body>
 </html>
-
-
-
-

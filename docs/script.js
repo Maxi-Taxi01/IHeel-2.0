@@ -1,220 +1,119 @@
-// Hamburger Menu Toggle
-const hamburger = document.querySelector('.hamburger');
-const navMenu = document.querySelector('.nav-menu');
+const header = document.querySelector('.site-header');
+const menuButton = document.querySelector('.menu-button');
+const navigation = document.querySelector('.site-nav');
 
-hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('active');
-    navMenu.classList.toggle('active');
+function closeMenu() {
+  navigation.classList.remove('is-open');
+  menuButton.setAttribute('aria-expanded', 'false');
+  menuButton.querySelector('.sr-only').textContent = 'Open menu';
+}
+
+menuButton.addEventListener('click', () => {
+  const isOpen = navigation.classList.toggle('is-open');
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+  menuButton.querySelector('.sr-only').textContent = isOpen ? 'Close menu' : 'Open menu';
 });
 
-// Close menu when clicking on a nav link
-document.querySelectorAll('.nav-menu a').forEach(link => {
-    link.addEventListener('click', () => {
-        hamburger.classList.remove('active');
-        navMenu.classList.remove('active');
-    });
+navigation.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
+window.addEventListener('scroll', () => header.classList.toggle('is-scrolled', window.scrollY > 12), { passive: true });
+
+const observedSections = [...document.querySelectorAll('main section[id], main article[id]')];
+const navLinks = [...navigation.querySelectorAll('a')];
+if ('IntersectionObserver' in window) {
+  const sectionObserver = new IntersectionObserver((entries) => {
+    const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+    if (!visible) return;
+    navLinks.forEach((link) => link.toggleAttribute('aria-current', link.getAttribute('href') === `#${visible.target.id}`));
+  }, { rootMargin: '-20% 0px -65% 0px', threshold: [0, 0.15, 0.5] });
+  observedSections.forEach((section) => sectionObserver.observe(section));
+}
+
+const lightbox = document.querySelector('.lightbox');
+const lightboxImage = lightbox.querySelector('img');
+const lightboxCaption = lightbox.querySelector('p');
+const closeLightbox = lightbox.querySelector('.lightbox-close');
+let lightboxTrigger = null;
+
+function openLightbox(trigger) {
+  lightboxTrigger = trigger;
+  const source = trigger.dataset.lightboxSrc || trigger.querySelector('img')?.src;
+  const image = trigger.querySelector('img');
+  lightboxImage.src = source;
+  lightboxImage.alt = image?.alt || '';
+  lightboxCaption.textContent = trigger.dataset.caption || image?.alt || '';
+  lightbox.showModal();
+  closeLightbox.focus();
+}
+
+document.querySelectorAll('.image-action').forEach((trigger) => trigger.addEventListener('click', () => openLightbox(trigger)));
+closeLightbox.addEventListener('click', () => lightbox.close());
+lightbox.addEventListener('click', (event) => {
+  const bounds = lightbox.getBoundingClientRect();
+  const outside = event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom;
+  if (outside) lightbox.close();
+});
+lightbox.addEventListener('close', () => {
+  lightboxImage.src = '';
+  lightboxTrigger?.focus();
 });
 
-// Smooth scroll for navigation links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-        }
-    });
+document.querySelectorAll('[data-carousel]').forEach((carousel) => {
+  const sources = [...carousel.querySelectorAll('.carousel-sources [data-src]')];
+  const image = carousel.querySelector('.carousel-media img');
+  const action = carousel.querySelector('.image-action');
+  const count = carousel.querySelector('[data-count]');
+  let current = 0;
+
+  function show(index) {
+    current = (index + sources.length) % sources.length;
+    const item = sources[current];
+    image.src = item.dataset.src;
+    image.alt = item.dataset.alt;
+    action.dataset.lightboxSrc = item.dataset.src;
+    action.dataset.caption = item.dataset.alt;
+    count.textContent = `${current + 1} / ${sources.length}`;
+  }
+
+  carousel.querySelector('[data-prev]').addEventListener('click', () => show(current - 1));
+  carousel.querySelector('[data-next]').addEventListener('click', () => show(current + 1));
 });
 
-// Add scroll effect to header
-let lastScroll = 0;
-const header = document.querySelector('.header');
+const trajectory = document.querySelector('.trajectory');
+const trajectorySteps = trajectory ? [...trajectory.querySelectorAll('li')] : [];
+const caseHero = document.querySelector('.case-hero');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+let motionFrame = 0;
 
-window.addEventListener('scroll', () => {
-    const currentScroll = window.pageYOffset;
-    
-    if (currentScroll <= 0) {
-        header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
-    } else if (currentScroll > lastScroll) {
-        // Scrolling down
-        header.style.transform = 'translateY(-100%)';
-    } else {
-        // Scrolling up
-        header.style.transform = 'translateY(0)';
-        header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
-    }
-    
-    lastScroll = currentScroll;
+function updateEvidenceRoute() {
+  motionFrame = 0;
+  if (!trajectory || !caseHero || reducedMotion.matches) return;
+
+  const rect = caseHero.getBoundingClientRect();
+  const start = window.innerHeight * 0.82;
+  const travel = rect.height + window.innerHeight * 0.62;
+  const progress = Math.max(0, Math.min(1, (start - rect.top) / travel));
+  const activeIndex = Math.min(trajectorySteps.length - 1, Math.floor(progress * trajectorySteps.length));
+
+  trajectory.style.setProperty('--route-scale', progress.toFixed(4));
+  trajectorySteps.forEach((step, index) => {
+    step.classList.toggle('is-complete', index < activeIndex);
+    step.classList.toggle('is-active', index === activeIndex);
+  });
+
+}
+
+function requestEvidenceRouteUpdate() {
+  if (motionFrame || reducedMotion.matches) return;
+  motionFrame = window.requestAnimationFrame(updateEvidenceRoute);
+}
+
+if (trajectory && caseHero && !reducedMotion.matches) {
+  document.body.classList.add('motion-ready');
+  updateEvidenceRoute();
+  window.addEventListener('scroll', requestEvidenceRouteUpdate, { passive: true });
+  window.addEventListener('resize', requestEvidenceRouteUpdate);
+}
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 820) closeMenu();
 });
-
-// Add animation on scroll for portfolio items
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -100px 0px'
-};
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
-        }
-    });
-}, observerOptions);
-
-// Observe portfolio items
-document.addEventListener('DOMContentLoaded', () => {
-    const portfolioItems = document.querySelectorAll('.portfolio-item');
-    
-    portfolioItems.forEach((item, index) => {
-        item.style.opacity = '0';
-        item.style.transform = 'translateY(30px)';
-        item.style.transition = `all 0.6s ease ${index * 0.1}s`;
-        observer.observe(item);
-    });
-});
-
-// Add active state to navigation based on scroll position
-window.addEventListener('scroll', () => {
-    const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-menu a');
-    
-    let current = '';
-    
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop;
-        const sectionHeight = section.clientHeight;
-        
-        if (window.pageYOffset >= sectionTop - 100) {
-            current = section.getAttribute('id');
-        }
-    });
-    
-    navLinks.forEach(link => {
-        link.classList.remove('active');
-        if (link.getAttribute('href') === `#${current}`) {
-            link.classList.add('active');
-        }
-    });
-});
-
-// Image Carousel for Personal Projects
-document.addEventListener('DOMContentLoaded', function() {
-    document.querySelectorAll('.carousel-thumbs').forEach(gallery => {
-        const carouselId = gallery.dataset.carousel;
-        const carousel = document.getElementById(carouselId);
-        if (!carousel) return;
-
-        const mainImg = carousel.querySelector('.carousel-main');
-        const thumbs = gallery.querySelectorAll('.carousel-thumb');
-        const prevBtn = carousel.querySelector('.carousel-prev');
-        const nextBtn = carousel.querySelector('.carousel-next');
-        const dotsContainer = carousel.querySelector('.carousel-dots');
-        let currentIndex = 0;
-
-        // Build dots
-        thumbs.forEach((_, i) => {
-            const dot = document.createElement('button');
-            dot.classList.add('carousel-dot');
-            if (i === 0) dot.classList.add('active');
-            dot.setAttribute('aria-label', 'Go to image ' + (i + 1));
-            dot.addEventListener('click', () => goTo(i));
-            dotsContainer.appendChild(dot);
-        });
-        const dots = dotsContainer.querySelectorAll('.carousel-dot');
-
-        function goTo(index) {
-            currentIndex = index;
-            mainImg.classList.add('fading');
-            setTimeout(() => {
-                mainImg.src = thumbs[index].src;
-                mainImg.alt = thumbs[index].alt;
-                mainImg.classList.remove('fading');
-            }, 200);
-
-            thumbs.forEach(t => t.classList.remove('active'));
-            thumbs[index].classList.add('active');
-            dots.forEach(d => d.classList.remove('active'));
-            dots[index].classList.add('active');
-        }
-
-        thumbs.forEach((thumb, i) => {
-            thumb.addEventListener('click', (e) => {
-                e.stopPropagation();
-                goTo(i);
-            });
-        });
-
-        prevBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            goTo((currentIndex - 1 + thumbs.length) % thumbs.length);
-        });
-
-        nextBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            goTo((currentIndex + 1) % thumbs.length);
-        });
-    });
-});
-
-// Image Lightbox Modal - Wait for DOM to load
-document.addEventListener('DOMContentLoaded', function() {
-    console.log('DOMContentLoaded event fired');
-    const imageModal = document.getElementById('image-modal');
-    const modalImage = document.querySelector('.modal-image');
-    const modalClose = document.querySelector('.modal-close');
-
-    console.log('imageModal:', imageModal);
-    console.log('modalImage:', modalImage);
-    console.log('modalClose:', modalClose);
-
-    if (imageModal && modalImage && modalClose) {
-        // Add click listeners to all project images
-        const projectImages = document.querySelectorAll('.project-images img');
-        console.log('Project images found:', projectImages.length);
-        
-        projectImages.forEach((img, index) => {
-            img.style.cursor = 'pointer';
-            img.addEventListener('click', function(e) {
-                console.log('Image clicked:', this.src);
-                e.stopPropagation();
-                modalImage.src = this.src;
-                modalImage.alt = this.alt;
-                imageModal.classList.add('active');
-                document.body.style.overflow = 'hidden';
-                console.log('Modal should be visible now');
-            });
-        });
-
-        // Close modal when clicking close button
-        modalClose.addEventListener('click', function() {
-            console.log('Close button clicked');
-            imageModal.classList.remove('active');
-            document.body.style.overflow = 'auto';
-        });
-
-        // Close modal when clicking outside the image
-        imageModal.addEventListener('click', (e) => {
-            if (e.target === imageModal) {
-                console.log('Outside image clicked, closing modal');
-                imageModal.classList.remove('active');
-                document.body.style.overflow = 'auto';
-            }
-        });
-
-        // Close modal with Escape key
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && imageModal.classList.contains('active')) {
-                console.log('Escape key pressed, closing modal');
-                imageModal.classList.remove('active');
-                document.body.style.overflow = 'auto';
-            }
-        });
-    } else {
-        console.error('Modal elements not found');
-    }
-});
-
